@@ -1,7 +1,48 @@
-# Documentation pour la création d'un Accordion
+<div align="center">
+  <h1>Documentation pour la création d'un Accordion</h1>
+</div>
 
 ## Introduction
 Un accordion est un élément d'interface utilisateur qui permet de masquer ou de montrer du contenu supplémentaire lorsque l'utilisateur interagit avec un bouton de bascule. Cette documentation vous guidera pour créer un accordion en utilisant HTML et des attributs personnalisés.
+
+<br>
+
+<div align="center">
+
+| Fonctionnalité                            | Disponibilité |
+| ----------------------------------------- | -------------- |
+| Animation à l'ouverture                    | <div align="center">✅</div>   |
+| Animation à la fermeture                  | <div align="center">✅</div>   |
+| Prévention du cliqueur fou                | <div align="center">✅</div>   |
+| Activation de l'animation avec attribut   | <div align="center" style="background-color:red; padding:2px; border-radius:50%;">❌</div>   |
+| Fermeture automatique du dernier ouvert  | <div align="center">✅</div>   |
+
+</div>
+
+## Sommaire
+
+- [Introduction](#introduction)
+- [Informations sur les data attributes](#informations-sur-les-data-attributes)
+- [Informations sur les classes](#informations-sur-les-classes)
+- [Exemple de code](#exemple-de-code)
+
+<br>
+
+### Informations sur les data attributes
+> * _**data-accordion-parent**_ <br><br>
+Le `data-accordion-parent` doit contenir l'ID du conteneur qui englobe les éléments `.accordion__container`. Il permet de fermer automatiquement l'accordion ouvert lorsqu'on clique sur un autre .accordion_button.
+
+<br>
+
+> * _**data-accordion-collapse**_<br><br>
+Le `data-accordion-collapse` contiendra l'id du panel de l'accordion (la partie qui doit s'ouvrir lorsqu'on clique).
+
+<br>
+
+### Informations sur les classes 
+Les classes `accordion__container`, `accordion_button `, `panel hidden` sont obligatoires pour le bon fonctionnement du composant UI. 
+
+<br>
 
 ## Exemple de code
 Voici un exemple de code pour créer un accordion :
@@ -18,7 +59,8 @@ Voici un exemple de code pour créer un accordion :
 </div>
 ```
 
-### Informations sur les data attributes : 
-> * **data-accordion-parent** <br><br>
-Le `data-accordion-parent` doit contenir l'ID du conteneur qui englobe les éléments `.accordion__container`. Il permet de fermer automatiquement l'accordion ouvert lorsqu'on clique sur un autre .accordion_button.
+<br>
 
+<div align="right">
+<i>Documentation rédigée par <code>Samuel CARDOSO</code>.</i>
+</div>
